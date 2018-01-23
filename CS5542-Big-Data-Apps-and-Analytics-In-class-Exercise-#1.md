@@ -47,5 +47,5 @@ Enter the following short program inside the python interactive shell:
 Submission Guidelines:
 1. Document your work with screenshots on a wiki page
 2. Include Class IDs of both the team members in the wiki page.
-7,18,24,25
+7,18
 3. Make sure there is only one submission per team.
